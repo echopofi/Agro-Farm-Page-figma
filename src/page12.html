@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>AgroFarm - Dashboard</title>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-black">
+
+    <!-- Mobile Container -->
+    <div class="relative w-[375px] h-screen overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="assets/bg12.png" alt="background image"
+             class="absolute inset-0 w-full h-full object-cover -z-10">
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black/50 -z-10"></div>
+
+        <!-- Header -->
+        <div class="flex justify-between items-center px-6 pt-8 text-white">
+            <h1 class="text-3xl font-bold">Hi, Saman</h1>
+            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                <img src="assets/dealer.png" alt="profile icon" class="w-10 h-10">
+            </div>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="mt-12 px-6 grid grid-cols-2 gap-8">
+
+            <!-- My Products -->
+            <div class="relative bg-white rounded-xl p-6 flex flex-col items-center justify-center
+                        border-4 border-green-800 shadow-lg">
+                <div class="absolute -top-6 bg-lime-400 p-3 rounded-lg shadow-md">
+                    <img src="assets/q1.png" alt="products icon" class="w-6 h-6">
+                </div>
+                <p class="mt-4 font-semibold text-center">My Products</p>
+            </div>
+
+            <!-- Orders -->
+            <div class="relative bg-white rounded-xl p-6 flex flex-col items-center justify-center
+                        border-4 border-indigo-600 shadow-lg">
+                <a href="page13.html">
+                    <div class="absolute -top-6 bg-lime-400 p-3 rounded-lg shadow-md">
+                        <img src="assets/q2.png" alt="orders icon" class="w-6 h-6">
+                    </div>
+                    <p class="mt-4 font-semibold text-center">Orders</p>
+                </a>
+            </div>
+
+            <!-- Payment -->
+            <div class="relative bg-white rounded-xl p-6 flex flex-col items-center justify-center
+                        border-4 border-green-500 shadow-lg">
+                <div class="absolute -top-6 bg-lime-400 p-3 rounded-lg shadow-md">
+                    <img src="assets/q3.png" alt="payment icon" class="w-6 h-6">
+                </div>
+                <p class="mt-4 font-semibold text-center">Payment</p>
+            </div>
+
+            <!-- Customer Chat -->
+            <div class="relative bg-white rounded-xl p-6 flex flex-col items-center justify-center
+                        border-4 border-red-500 shadow-lg">
+                <div class="absolute -top-6 bg-lime-400 p-3 rounded-lg shadow-md">
+                    <img src="assets/q4.png" alt="chat icon" class="w-6 h-6">
+                </div>
+                <p class="mt-4 font-semibold text-center">Customer Chat</p>
+            </div>
+
+        </div>
+
+        <!-- Store Locator -->
+        <div class="mt-10 px-6 text-white flex items-center gap-4">
+            <img src="assets/q5.png" alt="store locator icon" class="w-10 h-10">
+            <div>
+                <p class="font-semibold">Store Locator</p>
+                <p class="text-sm text-gray-300">Find Your Nearest Store</p>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="absolute bottom-0 w-full h-[70px] bg-white border-t 
+                    flex items-center justify-around">
+
+            <div>
+                <img src="assets/p8.png" alt="home icon" class="w-10 h-10">
+            </div>
+
+            <div>
+                <img src="assets/p9.png" alt="menu icon" class="w-10 h-10">
+            </div>
+
+            <div>
+                <img src="assets/p10.png" alt="profile icon" class="w-10 h-10">
+            </div>
+
+            <div>
+                <img src="assets/p11.png" alt="logout icon" class="w-10 h-10">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

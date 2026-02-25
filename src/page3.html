@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>AgroFarm - Grow Smarter</title>
+</head>
+
+<body class="h-screen overflow-hidden">
+    <!-- Mobile Container -->
+    <div class="h-full max-w-md mx-auto relative bg-cover bg-center" style="background-image: url('assets/plain\ bg.png');">
+        
+        <!-- Status Bar -->
+        <div class="flex justify-between items-center px-6 pt-3 text-white text-sm">
+            <span class="font-medium">9:41</span>
+            <div class="flex items-center gap-1">
+                <!-- Signal bars -->
+                <div class="flex gap-0.5">
+                    <div class="w-1 h-2 bg-white rounded-sm"></div>
+                    <div class="w-1 h-3 bg-white rounded-sm"></div>
+                    <div class="w-1 h-4 bg-white rounded-sm"></div>
+                    <div class="w-1 h-5 bg-white rounded-sm"></div>
+                </div>
+                <!-- WiFi icon -->
+                <div class="w-4 h-3 bg-white rounded-sm relative">
+                    <div class="absolute bottom-0 left-0 w-4 h-0.5 bg-white"></div>
+                    <div class="absolute bottom-1 left-0.5 w-3 h-0.5 bg-white"></div>
+                    <div class="absolute bottom-2 left-1 w-2 h-0.5 bg-white"></div>
+                </div>
+                <!-- Battery -->
+                <div class="w-6 h-3 border border-white rounded-sm relative">
+                    <div class="absolute right-0 top-1 w-0.5 h-1 bg-white rounded-r-sm"></div>
+                    <div class="absolute left-0 top-0.5 w-5 h-2 bg-green-400 rounded-sm"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex flex-col items-center justify-between h-full pb-8 px-6">
+            
+            <!-- Logo Section -->
+            <div class="flex flex-col items-center">
+                <!-- Logo Circle -->
+                <div class="w-32 h-32 bg-green-800 rounded-full border-4 border-white flex items-center justify-center mb-6">
+                    <img src="assets/farm logo.png" alt="AgroFarm Logo" class="w-20 h-20 object-contain">
+                </div>
+                <!-- Welcome Text -->
+                <h1 class="text-yellow-300 text-5xl font-bold text-center leading-tight mb-4">
+                    Welcome To<br>AgroFarm
+                </h1>
+                
+                <!-- Language Selection -->
+                <div class="text-center mb-8">
+                    <p class="text-white text-sm mb-2">Choose Language</p>
+                    <div class="flex gap-4 justify-center">
+                        <a href="#" class="text-white text-sm underline">English</a>
+                        <a href="#" class="text-white text-sm underline">Sinhala</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Role Selection -->
+            <div class="flex flex-col items-center gap-6 w-full max-w-xs">
+                <div class="flex gap-8 justify-center w-full">
+                    <!-- Farmer Option -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center mb-2">
+                            <a href="page10.html">
+                                <img src="assets/farmer.png" alt="Farmer" class="w-12 h-12 object-contain">
+                            </a>
+                        </div>
+                        <span class="text-white font-medium">Farmer</span>
+                    </div>
+                    
+                    <!-- Dealer Option -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center mb-2">
+                            <a href="page11.html">
+                                <img src="assets/dealer.png" alt="Dealer" class="w-12 h-12 object-contain">
+                            </a>
+                        </div>
+                        <span class="text-white font-medium">Dealer</span>
+                    </div>
+                </div>
+                
+                <!-- Popular Text -->
+                <p class="text-white text-center text-sm mb-4">
+                    We're popular in agriculture market globally
+                </p>
+                
+                <!-- Discover More Button -->
+                 <a href="page4.html">
+                    <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-gray-800 font-semibold py-3 px-8 rounded-full transition-colors">
+                        Discover More
+                    </button>
+                 </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

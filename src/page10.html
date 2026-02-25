@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>AgroFarm - Welcome</title>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-white">
+
+    <!-- Mobile Container -->
+    <div class="relative w-[375px] h-screen overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="assets/plain bg.png" alt="background image" 
+             class="absolute inset-0 w-full h-full object-cover -z-10">
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 -z-10"></div>
+
+        <!-- Logo + Welcome -->
+        <div class="flex items-center gap-4 px-6 mt-6">
+            <img src="assets/farm logo.png" alt="AgroFarm logo" class="w-14 h-14 rounded-full">
+            <h1 class="text-4xl font-extrabold text-yellow-300 italic">
+                Welcome !
+            </h1>
+        </div>
+
+        <!-- Center Content -->
+        <div class="flex flex-col items-center mt-12 gap-8">
+
+            <!-- Farmer Icon Circle -->
+            <div class="w-48 h-48 bg-white rounded-full border-4 border-black 
+                        flex items-center justify-center">
+                <img src="assets/farmer.png" alt="farmer icon" class="w-24 h-24">
+            </div>
+
+            <!-- Farmer Label -->
+            <div class="bg-[#F3C98B] border-4 border-black 
+                        px-12 py-3 rounded-xl text-2xl font-bold">
+                Farmer
+            </div>
+
+        </div>
+
+        <!-- Get Started Button -->
+        <div class="absolute bottom-24 w-full flex justify-center">
+            <button class="bg-yellow-300 hover:bg-yellow-400 transition 
+                           px-12 py-4 rounded-full text-lg font-semibold 
+                           flex items-center gap-4 shadow-lg">
+                Get Started
+                <span class="text-xl font-bold">»</span>
+            </button>
+        </div>
+
+        <!-- Bottom Indicator -->
+        <div class="absolute bottom-6 w-full flex justify-center">
+            <div class="w-24 h-1 bg-white rounded-full"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
